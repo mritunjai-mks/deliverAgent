@@ -1,0 +1,23 @@
+Kafka
+-------------------------------------------------------------
+Important Step
+*********************
+1. Start Zookeeper
+
+Go inside bin folder  --> open cmd --> zkServer.cmd
+
+2. Start Kafka Server
+
+Now go to kafka folder where you see bin and lib folder open dir in cmd -->
+bin\windows\kafka-server-start.bat config\kraft\server.properties
+
+3. a.Create New Topic with Kafka Topic
+kafka folder where you see bin and lib folder open dir in cmd -->
+bin\windows\kafka-topics.bat --create --topic user-topic --bootstrap-server localhost:9092 --partitions 1 --replication-factor 1
+
+   b.Produce message with Kafka-console producer
+
+
+   c.Consume the message with Kafka-console consumer
+   .\bin\windows\kafka-console-consumer.bat --topic location-update-topic --from-beginning --bootstrap-server localhost:9092
+-------------------------------------------------------------
